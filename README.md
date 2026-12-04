@@ -23,7 +23,7 @@ The [docs](https://reseam.app/docs/authoring/start/) walk through this template 
 - JDK 17.
 - Android SDK, with `ANDROID_HOME` pointing at it.
 - The `reseam` CLI, on `PATH` or at the path in `RESEAM_BIN`. Use the version that matches the plugin version in `settings.gradle.kts`. Releases ship Linux x64 and Windows x64 binaries; on other platforms [build it from source](https://reseam.app/docs/cli/install/).
-- A signing key: `reseam bundle keygen --out ~/.reseam/bundle-signing.key`. It prints the public key users will trust. Keep the key file private and out of the repository.
+- A signing key: `reseam bundle keygen --out ~/.reseam/bundle-signing.key`. It prints the public key users will trust. Keep the key file private and out of the repository. Make a new key for each patch source: Reseam knows a source by its key, so two sources signed with the same key count as one, and the community list shows only the older.
 
 ## Make it yours
 
